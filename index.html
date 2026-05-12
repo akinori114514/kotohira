@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>琴平空き家演劇祭（仮）｜仲間内共有用企画書</title>
+  <style>
+    :root {
+      --ink: #202832;
+      --muted: #66717d;
+      --accent: #8a3d26;
+      --accent-soft: #f7f1ec;
+      --line: #ded4cc;
+      --paper: #fffdf9;
+      --bg: #eee9e3;
+      --green-soft: #f1f6f4;
+      --shadow: 0 18px 50px rgba(43, 35, 28, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+      line-height: 1.72;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 18px 56px;
+      overflow-x: hidden;
+    }
+
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid rgba(138, 61, 38, 0.12);
+      box-shadow: var(--shadow);
+    }
+
+    .inner {
+      padding: 58px 70px 68px;
+    }
+
+    .kicker {
+      margin: 0 0 42px;
+      color: var(--accent);
+      font-family: "Hiragino Sans", "Yu Gothic", "YuGothic", sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    .label,
+    .meta b {
+      font-family: "Hiragino Sans", "Yu Gothic", "YuGothic", sans-serif;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 44px;
+      line-height: 1.16;
+      font-weight: 800;
+    }
+
+    .subtitle {
+      margin: 18px 0 42px;
+      color: var(--accent);
+      font-family: "Hiragino Sans", "Yu Gothic", "YuGothic", sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+    }
+
+    .note {
+      margin: 28px 0;
+      padding: 18px 20px;
+      background: var(--accent-soft);
+      border-left: 5px solid var(--accent);
+    }
+
+    .note.green {
+      background: var(--green-soft);
+      border-left-color: #3f5f56;
+    }
+
+    .note-title {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-family: "Hiragino Sans", "Yu Gothic", "YuGothic", sans-serif;
+      font-weight: 800;
+    }
+
+    .note p {
+      margin: 0;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 6px 18px;
+      margin: 24px 0 32px;
+      max-width: 760px;
+    }
+
+    .meta b {
+      color: var(--accent);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    section {
+      margin-top: 34px;
+      padding-top: 4px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      color: var(--accent);
+      font-size: 28px;
+      line-height: 1.26;
+      font-weight: 800;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 13px;
+      overflow-wrap: anywhere;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 14px;
+      padding-left: 1.35em;
+    }
+
+    li {
+      margin: 4px 0;
+    }
+
+    .definition-list {
+      display: grid;
+      gap: 9px;
+      margin: 6px 0 16px;
+    }
+
+    .definition-list div {
+      padding-left: 14px;
+      border-left: 3px solid var(--line);
+    }
+
+    .label {
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px 28px;
+    }
+
+    .card {
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      background: #fffaf5;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--accent);
+    }
+
+    .timeline {
+      display: grid;
+      gap: 9px;
+    }
+
+    .timeline div {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 16px;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(222, 212, 204, 0.75);
+    }
+
+    .timeline b {
+      color: var(--accent);
+      font-family: "Hiragino Sans", "Yu Gothic", "YuGothic", sans-serif;
+    }
+
+    footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 760px) {
+      body {
+        padding: 0;
+      }
+
+      main {
+        width: 100%;
+        max-width: 100%;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .inner {
+        width: 100%;
+        max-width: 100%;
+        padding: 32px 18px 44px;
+      }
+
+      h1 {
+        font-size: 28px;
+        word-break: keep-all;
+        overflow-wrap: anywhere;
+      }
+
+      p,
+      li,
+      .note,
+      .note p,
+      .definition-list div,
+      .timeline span,
+      .card {
+        max-width: 100%;
+        white-space: normal;
+        word-break: break-all;
+        overflow-wrap: anywhere;
+      }
+
+      .note {
+        max-width: 100%;
+      }
+
+      .subtitle {
+        font-size: 22px;
+      }
+
+      .meta,
+      .two-col,
+      .timeline div {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      html,
+      body {
+        background: #fff;
+      }
+
+      body {
+        padding: 0;
+      }
+
+      main {
+        max-width: none;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .inner {
+        padding: 20mm 18mm;
+      }
+
+      section {
+        break-inside: avoid-page;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="inner">
+      <p class="kicker">内部共有用 / たたき台 ver.0.1</p>
+      <h1>琴平空き家演劇祭（仮）</h1>
+      <p class="subtitle">仲間内共有用 企画書</p>
+
+      <div class="note">
+        <p class="note-title">この資料の目的</p>
+        <p>セシルさん・UT-LAB関係者・地域側ステークホルダーとの初期相談に向けて、企画の背景、狙い、実施イメージ、財務検討の論点を共有する。外部提出用の完成版ではなく、違和感や不足論点を出すための叩き台として扱う。</p>
+      </div>
+
+      <div class="meta">
+        <b>想定開催</b><span>2027年3月ごろ</span>
+        <b>準備期間</b><span>現地制作 約1か月 + 本番 約2週間</span>
+        <b>会場仮説</b><span>琴平町内の空き家 1〜5件</span>
+        <b>形式</b><span>演劇公演 / 展示 / アーティスト・イン・レジデンス / 回遊型チケット</span>
+        <b>作成日</b><span>2026年5月13日</span>
+      </div>
+
+      <p class="muted">※ 金額・体制・会場数は未確定。まずは仲間内の認識合わせを優先する。</p>
+
+      <section>
+        <h2>1. 背景</h2>
+        <p>UT-LABの友人であるセシルさん（藝大院生）が、香川県琴平町で演劇祭・芸術祭的なイベントを実施できるか相談している。背景には、地域の有力なバス会社とUT-LAB高木さんの接点がある。</p>
+        <p>高木さんは地域DAO関連の活動を通じて、以前にも琴平周辺で定住促進カンファレンスのようなイベントに関わっており、その流れで今回の話が出てきている。</p>
+        <p>地域側の問題意識は、琴平に「2時間以上滞在する理由」や「宿泊する理由」になるコンテンツが不足しているのではないか、という点にある。金刀比羅宮を中心に観光客は来るが、参拝後に長く滞在し、夜まで残り、宿泊につながる文化体験をどう作るかが課題になる。</p>
+        <p>セシルさんには、以前に埼玉の故祖父の空き家を使って「空き家劇場」を実施した経験がある。この知見を琴平に持ち込み、町内の空き家を複数活用して、演劇・展示・滞在制作を組み合わせる構想が出ている。</p>
+      </section>
+
+      <section>
+        <h2>2. 企画の基本仮説</h2>
+        <div class="note green">
+          <p class="note-title">コンセプト仮案</p>
+          <p>空き家を一時的な劇場・展示空間に変え、琴平に「回遊して観る」「夜まで残る」「泊まって体験する」理由をつくる。</p>
+        </div>
+        <ul>
+          <li>琴平町内の空き家1〜5件を使い、演劇公演・展示・小規模パフォーマンスの会場にする。</li>
+          <li>制作は学生団体、若手アーティスト、演劇関係者を呼び、アーティスト・イン・レジデンスに近い形で行う。</li>
+          <li>複数作品を同時または時間差で上演し、観客が町内を回遊する導線を作る。</li>
+          <li>単発チケットだけでなく、複数演目を見られるパックチケットや回遊パスポートを検討する。</li>
+          <li>静的展示や残置物を活用した展示・グッズ化も組み合わせ、演劇を見ない人でも触れられる入口を作る。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. なぜ琴平でやるのか</h2>
+        <div class="definition-list">
+          <div><span class="label">滞在時間：</span>参拝中心の短時間滞在から、複数会場を回る半日〜1日滞在へ伸ばす余地がある。</div>
+          <div><span class="label">宿泊理由：</span>夜公演・複数日パス・制作滞在の公開などを組むことで、泊まる動機を作れる。</div>
+          <div><span class="label">空き家活用：</span>空き家そのものを舞台美術・記憶の器として扱える。地域課題を単なる不動産活用に閉じない。</div>
+          <div><span class="label">演劇性：</span>琴平には金丸座という芝居の文脈がある。現代的な空き家演劇と歴史的な芝居文化を接続できる。</div>
+          <div><span class="label">地域連携：</span>バス会社、信金、宿泊施設、神社、商店街など、観光・交通・地域金融の関係者を巻き込みやすい。</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>4. 実施イメージ</h2>
+        <div class="definition-list">
+          <div><span class="label">開催時期：</span>2027年3月ごろ。春休み・年度末・観光シーズン手前のタイミングを想定。</div>
+          <div><span class="label">制作期間：</span>本番前に約1か月の現地滞在制作。会場確認、稽古、設営、地域調整を含む。</div>
+          <div><span class="label">本番期間：</span>約2週間。平日は展示・一部公演、週末に複数公演を集中させる案もあり。</div>
+          <div><span class="label">会場：</span>空き家1〜5件。初回は安全・運営負荷を見ながら3〜4件程度が現実的な中心案。</div>
+          <div><span class="label">参加者：</span>セシルさん、制作チーム、学生団体、若手アーティスト、地元協力者、運営スタッフ。</div>
+          <div><span class="label">鑑賞形態：</span>単発鑑賞、複数演目パック、町歩き型パスポート、展示のみの低価格導線など。</div>
+        </div>
+        <p>初回から小さくやりすぎると、地域の滞在課題に対するインパクトが出にくい。一方で、5会場以上・10団体以上まで広げると制作管理と安全管理の負荷が急に上がる。仲間内の議論では「中〜大規模を目指すが、初回は管理可能な上限を慎重に見る」という前提を置きたい。</p>
+      </section>
+
+      <section>
+        <h2>5. 関係者と役割の仮説</h2>
+        <div class="two-col">
+          <div class="card">
+            <h3>企画・制作側</h3>
+            <p><span class="label">セシルさん：</span>企画発起人、芸術面の中心、参加アーティストの設計。活動費をどう計上するかも要検討。</p>
+            <p><span class="label">UT-LAB / 高木さん：</span>地域側との接続、DAO・地域実験文脈の整理。どこまで実務・信用補完に関与できるかを確認。</p>
+            <p><span class="label">参加団体 / アーティスト：</span>作品制作、公演、展示、滞在制作。報酬・制作費・食費・宿泊・売上シェアの条件整理が必要。</p>
+          </div>
+          <div class="card">
+            <h3>地域側</h3>
+            <p><span class="label">地域バス会社：</span>東京-香川間移動、現地交通、地域側調整の後ろ盾。移動支援の条件と現金協賛の可能性を分けて確認。</p>
+            <p><span class="label">空き家管理側：</span>会場候補、宿泊候補、所有者との接点。安全面・契約面・近隣説明の責任分界が重要。</p>
+            <p><span class="label">信金・地元企業：</span>協賛、地域信用、広報協力。地域貢献予算としてどの規模感なら検討可能かを見る。</p>
+            <p><span class="label">神社・参道・商店街：</span>回遊導線、企画連携、広報接点。場所利用や名称利用は慎重に確認する。</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>6. 財務検討の入口</h2>
+        <p>今回の重要論点は、イベントを単なる学生企画や持ち出しの地域イベントにしないこと。セシルさんを含む主催側の活動費を計上し、次回につながる純利も残す前提で考える。仲間内ではまず、現金支出・現物協賛・収入可能性を分けて整理する。</p>
+        <div class="definition-list">
+          <div><span class="label">現金支出：</span>制作費、運営人件費、食費、現地交通、機材、広報、保険、許認可、記録、予備費。</div>
+          <div><span class="label">現物協賛：</span>東京-香川間移動、宿泊、会場提供、地元調整、広報面の協力。P/Lには入れず、支援価値として別建て表示したい。</div>
+          <div><span class="label">収入：</span>チケット、パックチケット、クラファン、助成金、協賛金、グッズ、ツアー連動。</div>
+          <div><span class="label">純利：</span>100万円以上を最低目標、チケット次第で300万円程度まで上振れを狙う。使途は次年度原資・主催側報酬・法人化費用など。</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>7. アーティスト条件の考え方</h2>
+        <p>参加条件は複数案があり得る。ただし、ノーギャラ前提に寄せすぎると、企画の持続性・信用・参加者の生活の面で無理が出る。最低限、制作実費・滞在中の生活支援・交通宿泊条件は明確にしたい。</p>
+        <ul>
+          <li><span class="label">参加費型：</span>教育プログラム化しないと納得感が弱い。制作力としては不安。</li>
+          <li><span class="label">ノーギャラ型：</span>初回の小規模実験なら可能性はあるが、ブランドリスクがある。</li>
+          <li><span class="label">実費支給型：</span>制作費・食費・現地交通などを最低限支給。学生団体・若手には現実的な最低ライン。</li>
+          <li><span class="label">活動費支給型：</span>実費に加えて、団体ごとに少額の活動費を出す。初回の中心案になり得る。</li>
+          <li><span class="label">プロ枠型：</span>目玉となるプロ・準プロに出演料を出す。集客・広報に効くが、予算の芯を作ってから判断。</li>
+          <li><span class="label">売上シェア型：</span>チケット売上の一部を団体へ還元。固定保証と組み合わせると健全。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>8. 収入源の仮説</h2>
+        <ul>
+          <li><span class="label">助成金：</span>文化芸術、地域芸術祭、若手アーティスト支援、香川県内の地域文化系の枠を探す。2026年春〜夏には申請準備が必要。</li>
+          <li><span class="label">バス会社：</span>すでに交通・宿泊支援の期待がある。現金協賛は確度未定だが、地域課題解決の実証として提案余地あり。</li>
+          <li><span class="label">信金：</span>地域貢献・空き家活用・観光消費の文脈で協賛可能性。バス会社経由の紹介が重要。</li>
+          <li><span class="label">クラファン：</span>空き家、演劇、琴平、若手制作をストーリー化。観劇付きツアーや支援者限定回を設計したい。</li>
+          <li><span class="label">チケット：</span>単発券だけでなく、複数会場を回るパックチケットを中心に設計する。</li>
+          <li><span class="label">グッズ：</span>残置物・空き家の記憶・パンフレット・図録・トートなど。原価と在庫リスクは要管理。</li>
+          <li><span class="label">トグル / UT-LAB関係：</span>協賛または信用補完、広報、法人格・事務局機能の相談余地。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>9. 現時点の主要論点</h2>
+        <div class="definition-list">
+          <div><span class="label">規模：</span>小さすぎると地域課題に対する説得力が弱い。初回の標準案を3〜4会場・6〜8組程度で置くか。</div>
+          <div><span class="label">会場安全：</span>空き家を使うため、怪我・火災・近隣苦情のリスクがある。保険、導線、夜間運用の条件整理が必要。</div>
+          <div><span class="label">宿泊：</span>アーティスト・スタッフの生活基盤になる。人数上限、風呂・洗濯・食事の運用を確認する。</div>
+          <div><span class="label">現金収支：</span>移動宿泊が現物協賛でも、運営には現金が必要。最低必要現金と資金ショート回避策を見る。</div>
+          <div><span class="label">法人・主催名義：</span>協賛金・助成金・契約・責任主体に関わる。個人、実行委員会、既存法人、合同会社等を比較する。</div>
+          <div><span class="label">地元連携：</span>地域側の協力がないと会場・広報・宿泊・安全面が成立しない。バス会社から誰を紹介してもらうかが重要。</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>10. ざっくりスケジュール</h2>
+        <div class="timeline">
+          <div><b>2026年5月</b><span>仲間内で企画の前提共有。セシルさん・高木さん・関係者で規模感と目的をすり合わせる。</span></div>
+          <div><b>2026年6〜7月</b><span>現地候補調査、空き家・宿泊・協力者の確認。助成金候補の洗い出し。</span></div>
+          <div><b>2026年8〜9月</b><span>主催体制・法人/実行委員会方針の決定。概算予算を固める。</span></div>
+          <div><b>2026年9〜12月</b><span>助成金申請、協賛交渉、参加団体候補への打診。</span></div>
+          <div><b>2027年1〜2月</b><span>クラファン、広報、チケット販売、会場整備、制作準備。</span></div>
+          <div><b>2027年2〜3月</b><span>現地レジデンス制作、稽古、設営、近隣説明、本番運営。</span></div>
+          <div><b>2027年3〜4月</b><span>撤収、精算、記録公開、次回開催に向けた振り返り。</span></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>11. 次に話したいこと</h2>
+        <ol>
+          <li>この企画の目的は「演劇作品を作ること」なのか、「琴平に滞在理由を作る実証」なのか、比重を確認する。</li>
+          <li>初回の規模をどこに置くか。1〜2会場ではなく、3〜4会場程度を標準案にするか。</li>
+          <li>バス会社に期待できる支援範囲を、移動・宿泊・地元調整・現金協賛に分けて確認する。</li>
+          <li>セシルさんの活動費、制作チームの人件費、参加アーティスト条件をどこまで現実的に見るか。</li>
+          <li>助成金を本気で取りに行く場合、誰が申請書を書くか、どの名義で申請するかを決める。</li>
+          <li>琴平側で最初に会うべき人を整理する。バス会社、空き家管理者、宿泊関係者、信金、神社・参道関係者など。</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>12. 共有時の扱い</h2>
+        <p>この資料は、企画を固めるための初期メモであり、まだ外部協賛依頼・助成金申請にそのまま使う段階ではない。仲間内では、違和感のある前提、足りない関係者、現実的でない数字、セシルさん本人の意向とズレる部分を洗い出す用途で使う。</p>
+        <div class="note green">
+          <p class="note-title">次版で足すとよいもの</p>
+          <p>現地写真、空き家劇場の過去実績、想定会場マップ、収支シナリオ、ステークホルダー別の提案文、法人/実行委員会の体制案。</p>
+        </div>
+      </section>
+
+      <footer>
+        内部共有用 | 琴平空き家演劇祭（仮）
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
